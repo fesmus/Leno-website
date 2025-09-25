@@ -19,7 +19,7 @@ document.addEventListener("DOMContentLoaded", function () {
     modal.style.display = "block";
 
     //Replace the src attribute with the video url
-    videoPlayer.src = "https://vt.tiktok.com/ZSDVWyN8N/";
+    videoPlayer.src = "https://youtu.be/WjbHqis8_wI?si=r_wDmVfKty6VGy2H";
 
     //close modal on Close button click
     closeButton.addEventListener("click", function () {
